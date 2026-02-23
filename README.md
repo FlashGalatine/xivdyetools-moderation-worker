@@ -1,3 +1,5 @@
+# NOTICE! This repo has been DEPRECATED! For the latest updates to the XIV Dye Tools app, see the mono-repo here: https://github.com/FlashGalatine/xivdyetools
+
 # XIV Dye Tools Moderation Worker
 
 **v1.0.0** | Discord moderation bot for XIV Dye Tools Community Presets, running on Cloudflare Workers using HTTP Interactions.
